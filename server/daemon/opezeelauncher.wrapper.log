@@ -1,0 +1,8 @@
+2025-12-03 17:30:59 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=4096 F:\Assiment\opEzee-launcher\server\node_modules\node-windows\lib\wrapper.js --file F:\Assiment\opEzee-launcher\server\app.js --scriptoptions= --log "OpEzeeLauncher wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-12-03 17:30:59 - Started 20864
+2025-12-08 22:58:07 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=4096 F:\Assiment\opEzee-launcher\server\node_modules\node-windows\lib\wrapper.js --file F:\Assiment\opEzee-launcher\server\app.js --scriptoptions= --log "OpEzeeLauncher wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-12-08 22:58:07 - Started 9596
+2025-12-09 06:24:01 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=4096 F:\Assiment\opEzee-launcher\server\node_modules\node-windows\lib\wrapper.js --file F:\Assiment\opEzee-launcher\server\app.js --scriptoptions= --log "OpEzeeLauncher wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-12-09 06:24:01 - Started 6600
+2025-12-09 06:25:21 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=4096 F:\Assiment\opEzee-launcher\server\node_modules\node-windows\lib\wrapper.js --file F:\Assiment\opEzee-launcher\server\app.js --scriptoptions= --log "OpEzeeLauncher wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-12-09 06:25:21 - Started 6528
